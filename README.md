@@ -1,6 +1,14 @@
 # 郭铭川｜同轴入路腹腔镜几何认知理论
 
-可直接部署到 GitHub Pages 的静态个人学术档案。核心内容直接存在于 HTML，不依赖 JavaScript 渲染；包含 Schema.org 结构化数据、双语摘要、站点地图、robots.txt、llms.txt 与 DOI 引用链。
+公开网站：https://singleport360-arch.github.io/
+
+郭铭川（Mingchuan Guo）的静态个人学术档案。核心内容直接存在于 HTML，不依赖 JavaScript 渲染；包含 Schema.org 结构化数据、双语摘要、站点地图、robots.txt、llms.txt 与 DOI 引用链。
+
+- ORCID：https://orcid.org/0000-0003-4693-7125
+- 同轴入路命名与四原则：https://doi.org/10.5281/zenodo.24943655
+- 几何认知框架：https://doi.org/10.5281/zenodo.24760402
+- VPR 理论预印本：https://doi.org/10.5281/zenodo.20715052
+- 130 例连续病例系列：https://doi.org/10.21203/rs.3.rs-9849292/v2
 
 ## 页面
 
@@ -33,17 +41,15 @@ npm run build
 npm run preview -- --port 7100
 ```
 
-## 发布到 GitHub Pages
+## 公开部署与学术锚点
 
-本项目按“用户主页仓库”配置，最省事的方式如下：
+- 公开仓库：`singleport360-arch/singleport360-arch.github.io`
+- 公开网站：https://singleport360-arch.github.io/
+- 发布方式：GitHub Actions 构建 Vite 项目并部署 `dist/`。
+- 规范网址：`vite.config.js` 中的 `siteUrl`。
+- 更新流程：修改 `main` 分支并推送后自动重新发布；线上可访问后再视为更新完成。
 
-1. 登录 GitHub，新建公开仓库，仓库名必须是 `<你的GitHub用户名>.github.io`，例如 `zhangsan.github.io`。
-2. 将本目录全部文件上传到仓库 `main` 分支，包含 `.github/workflows/deploy.yml`。
-3. 在仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。
-4. 首次 push 后，在 **Actions** 页等待 `Deploy GitHub Pages` 工作流完成。
-5. 部署地址为 `https://<你的GitHub用户名>.github.io/`。只有实际看到该地址返回本站内容后，才表示已上线。
-
-工作流会自动将规范网址设置为 `https://<仓库所有者>.github.io`，无需手工修改用户名。若使用自定义域名，请在 Actions 中同步设置 `VITE_SITE_URL`，并配置 DNS 与 `CNAME`。
+若以后绑定自定义域名，请同步更新规范网址、站点地图、结构化数据与 `CNAME`，并为新域名重新配置 Search Console。
 
 ## 内容维护
 

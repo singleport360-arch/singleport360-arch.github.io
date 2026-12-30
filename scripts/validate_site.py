@@ -7,6 +7,12 @@ dist = root / 'dist'
 errors = []
 report = []
 for html_path in sorted(dist.glob('*.html')):
+    if html_path.name.startswith('google') and html_path.name.endswith('.html'):
+        verification = html_path.read_text(encoding='utf-8').strip()
+        if verification != f'google-site-verification: {html_path.name}':
+            errors.append(f'{html_path.name}: invalid Google site-verification content')
+        report.append(f'{html_path.name}: Google site-verification file')
+        continue
     soup = BeautifulSoup(html_path.read_text(encoding='utf-8'), 'html.parser')
     ids = [tag.get('id') for tag in soup.find_all(attrs={'id': True})]
     if len(ids) != len(set(ids)):
