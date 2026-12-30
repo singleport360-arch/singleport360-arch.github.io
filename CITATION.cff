@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "郭铭川｜同轴入路腹腔镜几何认知理论"
+message: "如需引用理论或数据，请优先引用对应 DOI 预印本；本仓库用于作者学术身份与理论导航。"
+type: website
+authors:
+  - family-names: Guo
+    given-names: Mingchuan
+    name: 郭铭川
+    orcid: https://orcid.org/0000-0003-4693-7125
+url: https://singleport360-arch.github.io/
+license: CC-BY-4.0

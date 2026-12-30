@@ -1,0 +1,15 @@
+{
+  "name": "mingchuan-guo-coaxial-access",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "郭铭川医生与同轴入路腹腔镜几何认知理论体系的静态学术档案",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "node scripts/generate-seo.mjs && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "郭铭川｜同轴入路腹腔镜几何认知理论",
+  "short_name": "郭铭川·同轴入路",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f2",
+  "theme_color": "#f5f6f2",
+  "icons": [{"src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml"}]
+}

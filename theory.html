@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>理论体系｜同轴入路、器械几何与VPR框架｜郭铭川</title>
+  <meta name="description" content="同轴入路腹腔镜理论体系：空间位阻、双器械8类封闭分类、器械锥与视光锥、VPR四个任务变量及人体工学边界。">
+  <meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="%SITE_URL%/theory.html">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="manifest" href="./site.webmanifest">
+  <meta property="og:type" content="article"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="同轴入路腹腔镜理论体系"><meta property="og:description" content="把器械几何、认知几何与人体工学分层，把困难变成可讨论的对象。"><meta property="og:url" content="%SITE_URL%/theory.html"><meta property="og:image" content="%SITE_URL%/og-cover.png">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {"@type":"WebPage","@id":"%SITE_URL%/theory.html#page","url":"%SITE_URL%/theory.html","name":"同轴入路腹腔镜理论体系","inLanguage":"zh-CN","isPartOf":{"@id":"%SITE_URL%/#website"},"author":{"@id":"%SITE_URL%/about.html#person"},"about":["空间位阻","双器械布局封闭分类","器械锥","视光锥","视觉—本体感觉重映射"]},
+      {"@type":"DefinedTermSet","@id":"%SITE_URL%/theory.html#terms","name":"同轴入路腹腔镜核心术语","inLanguage":["zh-CN","en"],"hasDefinedTerm":[
+        {"@type":"DefinedTerm","name":"同轴入路腹腔镜","alternateName":"coaxial-access laparoscopy","description":"镜头与操作器械经同一通道进入体腔、共享同一枢轴点的腹腔镜入路。"},
+        {"@type":"DefinedTerm","name":"空间位阻","alternateName":"steric hindrance","description":"器械手柄与镜子光纤在有限空间内形成占位和物理阻挡；也用于描述腔内暴露空间的占位限制。"},
+        {"@type":"DefinedTerm","name":"枢轴支点","alternateName":"pivot point","description":"器械与镜杆或通道形成的相对固定接触支点，器械绕其摆动并沿自身轴线进退。"},
+        {"@type":"DefinedTerm","name":"深度错位","alternateName":"depth offset","description":"双器械尖端处于不同深度的叠加状态，不改变器械轴线关系。"},
+        {"@type":"DefinedTerm","name":"器械锥","alternateName":"instrument cone","description":"由操作器械与镜身共同构成、顶点在枢轴支点、锥口指向手柄的几何空间，用于理解手柄自由度。"},
+        {"@type":"DefinedTerm","name":"视光锥","alternateName":"visual-light cone","description":"镜头光源照射光锥与30°镜视空间锥的合称，其空间范围对应屏幕可见范围。"},
+        {"@type":"DefinedTerm","name":"视觉—本体感觉重映射","alternateName":"Visuo-Proprioceptive Remapping (VPR)","description":"视觉反馈、本体空间估计、手部运动与尖端效应在腹腔镜条件下解耦，并经动作—反馈循环重新整合的过程与解释框架。"}
+      ]}
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header"><div class="shell header-inner">
+  <a class="brand" href="./index.html" aria-label="郭铭川学术档案首页"><span class="brand-mark" aria-hidden="true"><span class="brand-dot"></span></span><span class="brand-text"><strong>郭铭川 · 几何认知研究档案</strong><span>MINGCHUAN GUO / ACADEMIC ARCHIVE</span></span></a>
+  <button class="menu-toggle" type="button" aria-label="展开或收起导航" aria-expanded="false" aria-controls="site-navigation" data-menu-toggle>菜单</button>
+  <nav class="site-nav" id="site-navigation" data-open="false" aria-label="主导航"><a href="./index.html">首页</a><a href="./theory.html" aria-current="page">理论体系</a><a href="./principles.html">四原则</a><a href="./videos.html">手术实录</a><a href="./research.html">研究与引用</a><a href="./about.html">作者档案</a></nav>
+</div></header>
+<main id="main">
+  <section class="page-hero"><div class="shell page-hero-grid"><div><p class="eyebrow">THEORETICAL ARCHITECTURE</p><h1>一套理论，<br>三层几何，<br>一条技能习得主线。</h1></div><div><p class="lead">不把“单孔难”交给天赋解释。把器械、认知与身体分别拆开，再把它们重新连接。</p><div class="page-meta" style="margin-top:28px">内容底本：专著当前章节草稿<br>核心更新：VPR 四变量框架<br>公开证据：4 份 DOI 预印本</div></div></div></section>
+
+  <section class="section" id="definition"><div class="shell split-section">
+    <div class="sticky-title"><p class="eyebrow">01 / NOMENCLATURE</p><h2>同轴入路：<br>从计数到结构</h2><nav class="toc" aria-label="本页目录"><a href="#instrument">器械几何</a><a href="#taxonomy">8类封闭分类</a><a href="#dual-cone">双锥与硬约束</a><a href="#vpr">VPR框架</a><a href="#ergonomics">人体工学</a><a href="#terms">核心术语</a></nav></div>
+    <div class="prose"><p><strong>同轴入路腹腔镜</strong>（coaxial-access laparoscopy）的定义是：凡镜头与操作器械经同一通道进入体腔、共享同一枢轴点的腹腔镜入路，皆为同轴入路。</p><p>“单孔”与“同轴”不是互相替换的同义词。前者按切口数量与部位分类，后者按镜头—器械—枢轴的几何关系分类。经脐单孔是本体系全部实践验证的载体；vNOTES、单孔胸腔镜及其他单通道场景属于几何外推。</p><div class="callout"><h3>两种机械亚型，不能混用红利</h3><p><strong>腔道同轴</strong>：器械经镜内工作通道同心套叠，器械与视线锁死同向。<strong>枢轴支点同轴</strong>：器械经镜旁缝隙进入，与镜头共享通道口支点，可绕支点锥形摆动。本站四原则按后者构建，“所见即所及”不自动延伸到腔道同轴。</p></div><p>同轴与特定切口解耦之后，理论接口可以延伸到任意位置同轴、单孔+n与双单孔场景；这些属于结构推演，不等于临床有效性已经得到各场景验证。</p></div>
+  </div></section>
+
+  <section class="section" id="instrument"><div class="shell split-section">
+    <div class="sticky-title"><p class="eyebrow">02 / INSTRUMENT GEOMETRY</p><h2>器械几何：<br>位阻与重建</h2></div>
+    <div class="prose"><h2 style="margin-top:0">空间位阻：把三个麻烦统一为一个对象</h2><p>器械打架、器械拥堵与问题层的“筷子效应”，共同指向一个几何事实：<strong>器械手柄与镜子光纤在腹腔外的有限空间里形成物理阻挡。</strong>本体系借用化学中的“空间位阻”命名这一对象。</p><p>位阻在常规器械条件下不可消除，但可以管理：一深一浅制造手柄错层、按需调用加长器械、退镜保持远视野、减小通道占位，以及利用适当小切口稳定枢轴支点。位阻既是障碍，也可以成为控制柄。</p><div class="callout warning"><h3>约束是几何事实，困难是认知状态</h3><p>这不是说冲突不会发生，而是说冲突可以被命名、分类和管理，不再被笼统归因于术者“没有天赋”。</p></div><h3>操作三角并未消失，而是被极限压缩</h3><p>多孔腹腔镜的孔位天然给出操作三角。同轴条件下，器械从镜身两侧进入，仍可构成以通道为顶点的三角，只是顶角被压缩。孔距同时影响腔内夹角与体外位阻：夹角缩小与手柄拥挤，是同一约束的两面。</p><p>重建的目标不是外观上的顶角，而是三样操作能力：精细操作的汇聚结构、尖端间距的自由、尖端的移动范围。工具就是对侧进入、平行与交叉切换、深度错位，以及三器械时的参照轴迁移。</p></div>
+  </div></section>
+
+  <section class="section" id="taxonomy"><div class="shell">
+    <div class="section-heading"><span class="section-index">CLOSED TAXONOMY</span><div><p class="eyebrow">双器械封闭分类</p><h2>8个离散形态类，<br>外加一个连续深度参数。</h2><p>进入方式 × 基本关系 × 主操作手构成8类；深度错位可叠加于各类。分类面向人的操作与训练，不要求术者记忆所有连续空间坐标。</p></div></div>
+    <div style="overflow-x:auto"><table class="taxonomy"><thead><tr><th>进入方式</th><th>基本关系</th><th>主操作手</th><th>离散形态</th></tr></thead><tbody>
+      <tr><td rowspan="3">对侧进入</td><td>平行（腔内不交叉）</td><td>左手 / 右手</td><td>2类</td></tr><tr><td>前交叉（以辅助器械为参照）</td><td>左手 / 右手</td><td>2类</td></tr><tr><td>后交叉（以辅助器械为参照）</td><td>左手 / 右手</td><td>2类</td></tr>
+      <tr><td>同侧进入</td><td>平行关系的退化情形</td><td>左手 / 右手</td><td>2类</td></tr>
+      <tr><td colspan="3"><strong>合计</strong></td><td><strong>8类 + 连续深度参数 Δ</strong></td></tr>
+    </tbody></table></div>
+    <div class="definition" style="margin-top:40px"><div class="prose"><h3>封闭性的四个判据</h3><ul><li><strong>无遗漏：</strong>支点、轴线、深度与主手可以完全描述任一形态。</li><li><strong>无重叠：</strong>同侧/对侧、交叉/不交叉、前/后、左/右均为互斥划分。</li><li><strong>不可约：</strong>删去任何一层，都会丢失具有操作后果的差别。</li><li><strong>退化不添类：</strong>尖端重叠、共面碰撞与同侧退化都有明确归属。</li></ul></div><div class="definition-note"><p><strong>平行</strong>：双器械在腹腔内不交叉，尖端重叠是其子集。</p><p><strong>前/后交叉</strong>：以相对不动的辅助器械为参照，判断频繁移动的主操作器械从前方还是后方越过。</p><p><strong>深度错位</strong>：尖端深度差，是叠加维度，不是第三种基本关系。</p></div></div>
+    <figure class="figure"><img src="./images/reconstruction.webp" alt="同轴入路操作自由度的四种重建手法：对侧进入平行、平行与交叉切换、深度错位、三器械参照轴迁移" loading="lazy" width="1600" height="1000"><figcaption><span>FIG. 2-7</span><span>重建四手法：对侧进入建立精细操作基础；平行/交叉切换释放尖端间距；深度错位扩大移动范围；三器械操作通过参照轴迁移重建平行关系。图像来自作者当前书稿。</span></figcaption></figure>
+  </div></section>
+
+  <section class="section" id="dual-cone"><div class="shell split-section">
+    <div class="sticky-title"><p class="eyebrow">03 / HARD CONSTRAINTS</p><h2>双锥模型：<br>同一几何体的两端</h2></div>
+    <div class="prose"><p><strong>器械锥</strong>由操作器械与镜身共同构成，顶点在枢轴支点，锥口指向手柄，管手柄自由度。<strong>视光锥</strong>由镜头光源照射锥与30°镜视空间锥构成，管操作区域内能否看见器械。</p><p>常规30°镜的光纤接口与镜体垂直，斜面方向与光纤方向相反。器械尖端进入视光锥时，杠杆另一端的手柄便落入光纤象限，由此得到第一硬约束：</p><div class="callout"><h3>要看见器械，光纤必须与器械手柄同向</h3><p>手法无法绕开这一结构约束，但可以管理冲突程度。退镜、浅插入，把棱长留在体外；固定顶角下，体外棱越长，手柄端间距越大。</p></div><p><strong>光纤即方向盘：</strong>助手先把操作区调至屏幕中央，再锚定光纤方向；主刀通过器械布局与镜头深浅管理空间。双手操作时，“越精细越要近视野”的多孔直觉需要反转——精细操作更需要保留手柄自由度。</p></div>
+  </div><div class="shell"><figure class="figure"><img src="./images/dual-cone.webp" alt="器械锥与视光锥双锥模型侧视图，显示枢轴支点、手柄、光纤与器械尖端的方向关系" loading="lazy" width="1400" height="1000"><figcaption><span>FIG. 11-2</span><span>器械锥锥口指向手柄，视光锥自30°镜斜面发出；两锥共同解释“器械进入视野”与“手柄—光纤同向”的硬约束。图像来自作者当前书稿。</span></figcaption></figure></div></section>
+
+  <section class="section section-dark" id="vpr"><div class="shell split-section">
+    <div class="sticky-title"><p class="eyebrow">04 / INDEPENDENT VPR THEORY</p><h2>VPR：<br>技能如何重新耦合</h2></div>
+    <div class="prose"><p><strong>视觉—本体感觉重映射</strong>（Visuo-Proprioceptive Remapping，VPR）是一项独立的理论研究，不是几何操作方法的下位内容。它研究技能习得本身：腹腔镜如何把直接手工操作中已经自然耦合的系统功能性拆开，人又如何通过训练重新整合。</p><h3>四个相互耦合的任务变量</h3><ol><li><strong>视觉信息获取：</strong>直接观察变为监视器间接图像，视轴、放大倍率与显示方位改变空间对应。</li><li><strong>本体空间信息换算：</strong>本体感觉仍来自肩肘腕指，但必须结合器械长度、插入深度与支点，推算尖端状态。</li><li><strong>手—尖端运动传导：</strong>刚性器械运动被分解为绕支点杠杆运动与沿轴进退，方向、增益和轨迹随之改变。</li><li><strong>整合：</strong>视觉反馈、本体估计与运动控制在连续动作—反馈循环中校准，形成稳定的尖端控制。</li></ol><p>重映射不是重学一条方向规则，而是通过“手怎样动—器械怎样动—画面怎样变化”的误差修正，把四个变量重新整合为统一的尖端控制系统。触觉与力反馈不在这一空间运动控制框架之内。</p><div class="callout" style="background:transparent;border-color:var(--paper)"><h3 style="color:var(--paper)">三个可分离但相互耦合的维度</h3><p>A：二维深度校准——器械可见，但夹取深度不准。B：本体空间记忆——器械脱屏，位置表征丢失。C：认知负荷——映射重配置与手术任务竞争资源。A/B的神经结构证据为间接证据，“可分离”不表示已证实的固定脑模块或学习顺序。</p></div><h3>单孔的认知友好，必须限定层面</h3><p>同轴平行时，近端手部与远端尖端的左右结构与默认配置同构；同轴交叉只需重建尖端跨侧的远端映射；多孔非同轴错配可能要求整只手及操作轴的一整串对应重建。因此，在视觉—本体感觉映射层面，单孔可以比多孔友好。</p><p>但孔位、站位、身体距离与插入深度都是映射参数。单孔训练向多孔迁移的是<strong>几何解构能力与单器械驾驭能力</strong>，不是校准豁免：准确结论是<strong>部分兼容——能力可以迁移，校准不能豁免。</strong></p><p class="muted">VPR是解释框架，不直接替代训练方案。它提出可由模拟器检验的预测；个人临床体验只是形成假说的线索，不是控制性证据。</p><a class="button" href="https://doi.org/10.5281/zenodo.20715052" target="_blank" rel="noopener noreferrer">阅读VPR公开预印本 ↗</a></div>
+  </div></section>
+
+  <section class="section" id="ergonomics"><div class="shell definition"><div><p class="eyebrow">05 / ERGONOMICS</p><h2 style="margin-top:20px;font:700 clamp(30px,4vw,48px)/1.3 var(--font-display)">身体也是器械链的一环。</h2></div><div class="definition-note"><p>单孔的完整困难必须分三层：<strong>认知几何上天然友好，器械几何上天然受限，人体工学上天然苛刻。</strong></p><p class="muted">双手向侧方水平伸出、远离身体，姿势维持本身消耗体力与认知资源。把姿势问题误判为天赋，或把器械位阻误判为手感，都会让训练用错方向。“身体即器械”因此是理论边界，不是附属建议。</p></div></div></section>
+
+  <section class="section" id="terms"><div class="shell split-section"><div><p class="eyebrow">GLOSSARY</p><h2>核心术语，<br>固定含义。</h2></div><dl class="term-list">
+    <div class="term-row"><dt>同轴入路腹腔镜<span>COAXIAL-ACCESS LAPAROSCOPY</span></dt><dd>镜头与操作器械经同一通道进入体腔、共享同一枢轴点的腹腔镜入路。</dd></div>
+    <div class="term-row"><dt>空间位阻<span>STERIC HINDRANCE</span></dt><dd>手柄、光纤或腔内结构占位造成的物理限制；体外器械位阻与腔内布局关系分属不同管辖。</dd></div>
+    <div class="term-row"><dt>枢轴支点<span>PIVOT POINT</span></dt><dd>相对固定的杠杆支点。器械绕其摆动并沿轴进退；动作不应带有改变支点位置的意图。</dd></div>
+    <div class="term-row"><dt>深度错位<span>DEPTH OFFSET</span></dt><dd>双器械尖端深度不同所形成的叠加状态，不改变平行或交叉的轴线关系。</dd></div>
+    <div class="term-row"><dt>器械锥 / 视光锥<span>INSTRUMENT / VISUAL-LIGHT CONE</span></dt><dd>前者描述手柄自由度，后者描述屏幕可见范围；两者共同解释视野与手柄的几何硬约束。</dd></div>
+    <div class="term-row"><dt>几何解构<span>GEOMETRIC DECOMPOSITION</span></dt><dd>把手术困难拆成位阻、同轴、操作三角、映射等可分别认识和解决的几何对象。</dd></div>
+    <div class="term-row"><dt>VPR<span>VISUO-PROPRIOCEPTIVE REMAPPING</span></dt><dd>视觉、本体感觉、手部运动与尖端效应从解耦到重新耦合的技能习得解释框架。</dd></div>
+  </dl></div></section>
+</main>
+<footer class="site-footer"><div class="shell"><div class="footer-grid"><div><p class="footer-title">从结构，到法则。</p><p class="muted small">下一页：同轴入路的几何认知四原则。</p></div><div class="footer-links"><a href="./principles.html">阅读四原则 →</a><a href="./research.html">研究与引用</a><a href="./index.html">返回首页</a></div></div><div class="footer-bottom"><span>© 2026 MINGCHUAN GUO</span><span>THEORY / CURRENT MANUFACTURE DRAFT</span></div></div></footer>
+<script type="module" src="./src/main.js"></script>
+</body></html>
